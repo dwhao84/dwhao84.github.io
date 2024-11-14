@@ -1,6 +1,6 @@
-# About Me 關於我
+# **About Me 關於我**
 
-你好，我是 Da-Wei，1995 年生，來自台北。
+你好，我是 Da-Wei。
 
 
 
