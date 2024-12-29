@@ -3,7 +3,7 @@
 iOS developer
 0987-665-751 | [dwsamurai84@gmail.com](https://github.com/dwhao84/dwhao84.github.io.git)
 
-## **Skill**s
+## **技術**
 
 - **Swift**
 
@@ -12,11 +12,7 @@ iOS developer
   - Git / Swift Package Manager / RESTful API
   - Design Pattern: MVC / Singletion / Notification
 
-## **Self introduction**
-
-Hello, I'm David Ho, 29 years old. I've dedicated myself to learning iOS app development to address practical needs in both life and work. I have published apps on the App Store and possess experience with multiple database (CRUD) application projects.
-
-## **Projects**
+## **專案**
 
 ### **Drink Order App**
 
@@ -33,7 +29,7 @@ Hello, I'm David Ho, 29 years old. I've dedicated myself to learning iOS app dev
 - [作品介紹](https://medium.com/彼得潘的-swift-ios-app-開發教室/hw-47-串接you-bike-api-資料存到core-data-70fa9782e915) | [GitHub](https://github.com/dwhao84/HW-44-JSON-Decoder)
   - Developed a YouBike app that integrates Open Data API to provide real-time station search, navigation features, and favorites management. Built using UIKit, MKMapKit for mapping functionality, and Core Data for data storage.
 
-## **Working Experience**
+## **工作經驗**
 
 
 
@@ -47,11 +43,11 @@ Hello, I'm David Ho, 29 years old. I've dedicated myself to learning iOS app dev
  </a>
 </div>
 
-## **Contact & Blog**
+## **聯絡方式 & 部落格**
 
 - ✉️ Email: [dwsamurai84@gmail.com](mailto:dwsamurai84@gmail.com)
 - 💻 GitHub: [dwhao84](https://github.com/dwhao84)
 - 📝 Medium: [@dwsamurai84_dev](https://medium.com/@dwsamurai84_dev)
 - 📝 HackMD: [@dwhao84](https://hackmd.io/@dwhao84)
 
-This website built by [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) theme。
+此網站是由 [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) 的主題建立。

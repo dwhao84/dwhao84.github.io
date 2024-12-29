@@ -1,4 +1,4 @@
-# **技術能力 / Tech Stacks**
+# **Tech Stacks**
 
 <!--- Swift --->
 
