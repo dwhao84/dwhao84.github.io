@@ -8,7 +8,7 @@ iOS developer
 
 - **Swift**
 
-  - Swift, 1year
+  - Swift, 2 years
   - UIKit
   - Git / Swift Package Manager / RESTful API
   - Design Pattern: MVC / Singletion / Notification
@@ -43,6 +43,10 @@ iOS developer
 
 
 
+
+## Community
+
+* iPlayground 2024 Staff
 
 ## **GitHub Stats**
 
