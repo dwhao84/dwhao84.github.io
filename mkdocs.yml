@@ -26,7 +26,6 @@ nav:
   - 專案: projects.md
   - Blog:
       - blog/index.md
-      - Hello World: blog/posts/hello-world.md
   - Tags: tags.md
   - 聯絡方式: contact.md
 
