@@ -22,10 +22,6 @@ hide:
     <span class="tag-name">App Store</span>
     <span class="tag-desc">已上架 App、獨立開發作品與產品整理</span>
   </a>
-  <a href="../experience/" class="tag-card">
-    <span class="tag-name">Career</span>
-    <span class="tag-desc">工作經歷、接案與社群參與</span>
-  </a>
   <a href="../about/" class="tag-card">
     <span class="tag-name">UIKit</span>
     <span class="tag-desc">UIKit 維護、重構與既有專案開發經驗</span>

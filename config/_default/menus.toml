@@ -24,12 +24,6 @@
   weight = 4
 
 [[main]]
-  identifier = "experience"
-  name = "經驗"
-  url = "/experience/"
-  weight = 5
-
-[[main]]
   identifier = "privacy"
   name = "隱私權條款"
   url = "/privacy/"

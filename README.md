@@ -19,7 +19,6 @@ docs/
   index.md                  # Homepage (auto-generated)
   about.md                  # About me
   projects.md               # App Store projects (auto-generated)
-  experience.md             # Work experience
   contact.md                # Contact
   blog/
     posts/                  # Blog posts (Markdown)

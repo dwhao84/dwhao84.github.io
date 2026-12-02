@@ -16,7 +16,7 @@ customCSS = ["assets/custom.css"]
 
 replyByEmail = false
 
-mainSections = ["about", "projects", "tech", "experience", "contact"]
+mainSections = ["about", "projects", "tech", "contact"]
 
 disableImageOptimization = false
 disableImageOptimizationMD = false

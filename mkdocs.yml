@@ -23,7 +23,6 @@ extra_css:
 nav:
   - 首頁: index.md
   - 關於我: about.md
-  - 經歷: experience.md
   - 專案: projects.md
   - Blog:
       - blog/index.md
