@@ -29,18 +29,6 @@ iOS 工程師，負責內部 App 開發與維護。<br>
 
 ---
 
-## Experience
-
-| 期間 | 公司 | 職位 |
-|---|---|---|
-
-
-
-
-[查看詳細經歷 →](experience.md)
-
----
-
 ## Community
 
 - **iPlayground** 工作人員 — iOS 開發者社群活動協辦（[2026](https://iplayground.io/2026/)・[2024](https://iplayground.io/2024/)）
