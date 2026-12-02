@@ -1,6 +1,7 @@
 ---
-title: 部落格
+title: Blog
 description: iOS 開發學習筆記與技術心得
+hide:
+  - navigation
+  - toc
 ---
-
-# 部落格
