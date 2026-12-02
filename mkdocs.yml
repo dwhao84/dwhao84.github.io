@@ -24,7 +24,6 @@ nav:
   - 首頁: index.md
   - 關於我: about.md
   - 專案: projects.md
-  - Tags: tags.md
   - 聯絡方式: contact.md
 
 markdown_extensions:
