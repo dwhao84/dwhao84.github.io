@@ -10,7 +10,7 @@ hide:
 以下是目前網站內容的主題分類，之後新增文章或專案時可以持續擴充。
 
 <div class="tag-grid">
-  <a href="../blog/" class="tag-card">
+  <a href="../about/" class="tag-card">
     <span class="tag-name">Swift</span>
     <span class="tag-desc">Swift 語法、實作筆記與開發心得</span>
   </a>
